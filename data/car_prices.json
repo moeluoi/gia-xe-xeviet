@@ -4,7 +4,7 @@
     "handle": "@xeviet.official",
     "url": "https://www.youtube.com/@xeviet.official"
   },
-  "last_updated": "2026-11-28 11:44:04",
+  "last_updated": "2026-11-29 05:11:17",
   "videos": [
     {
       "video_id": "NcsZzVrU6b4",
@@ -15,6 +15,16 @@
       "has_car_pricing": true,
       "summary": "Video cập nhật giá bán và ưu đãi xả kho cuối tháng 11/2026 cho các phiên bản của mẫu SUV hạng B Kia Seltos, kèm chi tiết giá lăn bánh và tư vấn trả góp.",
       "extracted_count": 4
+    },
+    {
+      "video_id": "DhnLM7otDoQ",
+      "title": "Hơn 580 Triệu Mua VinFast Limo Green. Xả Kho Cuối Tháng 11, Giảm 113 Triệu! | Xe Việt",
+      "url": "https://www.youtube.com/watch?v=DhnLM7otDoQ",
+      "upload_date": "2026-11-28",
+      "thumbnail": "https://i.ytimg.com/vi/DhnLM7otDoQ/hqdefault.jpg",
+      "has_car_pricing": true,
+      "summary": "Video cập nhật chương trình ưu đãi xả kho cuối tháng 11/2026 cho mẫu xe điện VinFast Limo Green với mức giảm tiền mặt lên tới 113 triệu đồng, kèm chi tiết giá lăn bánh và phương án trả góp.",
+      "extracted_count": 1
     },
     {
       "video_id": "C6bWK86GGNE",
@@ -1018,6 +1028,78 @@
     }
   ],
   "cars": [
+    {
+      "car_id": "vinfast-limo-green-tieu-chuan",
+      "brand": "VinFast",
+      "model": "Limo Green",
+      "trim": "Tiêu chuẩn",
+      "year": 2026,
+      "segment": "MPV",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "video_id": "tkHhPBaUz6w",
+          "video_title": "VinFast Limo Green Tháng 10, Hơn 600 Triệu Là Mua Được. AE Chạy Dịch Vụ Quá Hợp Lý! | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=tkHhPBaUz6w&t=235s",
+          "timestamp_seconds": 235,
+          "timestamp_label": "03:55",
+          "listed_price": 699.0,
+          "discount_amount": 75.0,
+          "discount_pct": 10.7,
+          "net_price": 624.0,
+          "otr_tinh": 626.0,
+          "otr_hcm": 640.0,
+          "otr_hn": 640.0
+        },
+        {
+          "date": "2026-11-14",
+          "video_id": "mdTgdfmSjOM",
+          "video_title": "VinFast Limo Green Tháng 11. Giá Chỉ Hơn 600 Triệu, Ưu Đãi Mới Có Đáng Chốt? | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=mdTgdfmSjOM&t=314s",
+          "timestamp_seconds": 314,
+          "timestamp_label": "05:14",
+          "listed_price": 699.0,
+          "discount_amount": 75.0,
+          "discount_pct": 10.7,
+          "net_price": 624.0,
+          "otr_tinh": 626.0,
+          "otr_hcm": 626.0,
+          "otr_hn": 640.0
+        },
+        {
+          "date": "2026-11-28",
+          "year": 2026,
+          "video_id": "DhnLM7otDoQ",
+          "video_title": "Hơn 580 Triệu Mua VinFast Limo Green. Xả Kho Cuối Tháng 11, Giảm 113 Triệu! | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=DhnLM7otDoQ&t=523s",
+          "timestamp_seconds": 523,
+          "timestamp_label": "08:43",
+          "listed_price": 699.0,
+          "discount_amount": 113.0,
+          "discount_pct": 16.2,
+          "net_price": 586.0,
+          "otr_tinh": 588.0,
+          "otr_hcm": 625.0,
+          "otr_hn": 602.0
+        }
+      ],
+      "latest_date": "2026-11-28",
+      "listed_price": 699.0,
+      "discount_amount": 113.0,
+      "discount_pct": 16.2,
+      "net_price": 586.0,
+      "otr_tinh": 588.0,
+      "otr_hcm": 625.0,
+      "otr_hn": 602.0,
+      "net_price_change": -38.0,
+      "discount_change": 38.0,
+      "previous_net_price": 624.0,
+      "video_id": "DhnLM7otDoQ",
+      "video_title": "Hơn 580 Triệu Mua VinFast Limo Green. Xả Kho Cuối Tháng 11, Giảm 113 Triệu! | Xe Việt",
+      "video_url": "https://www.youtube.com/watch?v=DhnLM7otDoQ&t=523s",
+      "timestamp_seconds": 523,
+      "timestamp_label": "08:43"
+    },
     {
       "car_id": "kia-seltos-1-5-at",
       "brand": "Kia",
@@ -5123,62 +5205,6 @@
       "video_url": "https://www.youtube.com/watch?v=hIronsXvQE4&t=410s",
       "timestamp_seconds": 410,
       "timestamp_label": "06:50"
-    },
-    {
-      "car_id": "vinfast-limo-green-tieu-chuan",
-      "brand": "VinFast",
-      "model": "Limo Green",
-      "trim": "Tiêu chuẩn",
-      "year": 2026,
-      "segment": "MPV",
-      "history": [
-        {
-          "date": "2026-10-15",
-          "video_id": "tkHhPBaUz6w",
-          "video_title": "VinFast Limo Green Tháng 10, Hơn 600 Triệu Là Mua Được. AE Chạy Dịch Vụ Quá Hợp Lý! | Xe Việt",
-          "video_url": "https://www.youtube.com/watch?v=tkHhPBaUz6w&t=235s",
-          "timestamp_seconds": 235,
-          "timestamp_label": "03:55",
-          "listed_price": 699.0,
-          "discount_amount": 75.0,
-          "discount_pct": 10.7,
-          "net_price": 624.0,
-          "otr_tinh": 626.0,
-          "otr_hcm": 640.0,
-          "otr_hn": 640.0
-        },
-        {
-          "date": "2026-11-14",
-          "video_id": "mdTgdfmSjOM",
-          "video_title": "VinFast Limo Green Tháng 11. Giá Chỉ Hơn 600 Triệu, Ưu Đãi Mới Có Đáng Chốt? | Xe Việt",
-          "video_url": "https://www.youtube.com/watch?v=mdTgdfmSjOM&t=314s",
-          "timestamp_seconds": 314,
-          "timestamp_label": "05:14",
-          "listed_price": 699.0,
-          "discount_amount": 75.0,
-          "discount_pct": 10.7,
-          "net_price": 624.0,
-          "otr_tinh": 626.0,
-          "otr_hcm": 626.0,
-          "otr_hn": 640.0
-        }
-      ],
-      "latest_date": "2026-11-14",
-      "listed_price": 699.0,
-      "discount_amount": 75.0,
-      "discount_pct": 10.7,
-      "net_price": 624.0,
-      "otr_tinh": 626.0,
-      "otr_hcm": 626.0,
-      "otr_hn": 640.0,
-      "net_price_change": 0.0,
-      "discount_change": 0.0,
-      "previous_net_price": 624.0,
-      "video_id": "mdTgdfmSjOM",
-      "video_title": "VinFast Limo Green Tháng 11. Giá Chỉ Hơn 600 Triệu, Ưu Đãi Mới Có Đáng Chốt? | Xe Việt",
-      "video_url": "https://www.youtube.com/watch?v=mdTgdfmSjOM&t=314s",
-      "timestamp_seconds": 314,
-      "timestamp_label": "05:14"
     },
     {
       "car_id": "ford-territory-titanium-x",
