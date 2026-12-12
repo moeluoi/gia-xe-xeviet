@@ -4,7 +4,7 @@ window.CAR_PRICE_DATA = {
     "handle": "@xeviet.official",
     "url": "https://www.youtube.com/@xeviet.official"
   },
-  "last_updated": "2026-12-12 14:50:07",
+  "last_updated": "2026-12-12 19:18:57",
   "videos": [
     {
       "video_id": "x2AvHkn28wU",
@@ -25,6 +25,16 @@ window.CAR_PRICE_DATA = {
       "has_car_pricing": true,
       "summary": "Video cập nhật chương trình giá bán và ưu đãi giữa tháng 12 cho dòng xe Kia Seltos với mức giảm giá tiền mặt từ 36 đến 47 triệu đồng tùy phiên bản, đưa giá khởi điểm của bản AT về mức 503 triệu đồng.",
       "extracted_count": 4
+    },
+    {
+      "video_id": "lXYwDIXdU8I",
+      "title": "Giá VinFast VF 5 Tháng 12/2026. Xả Kho Còn Hơn 400 Triệu. Chốt Ngay Hay Chờ Bản Mới? | Xe Việt",
+      "url": "https://www.youtube.com/watch?v=lXYwDIXdU8I",
+      "upload_date": "2026-12-12",
+      "thumbnail": "https://i.ytimg.com/vi/lXYwDIXdU8I/hqdefault.jpg",
+      "has_car_pricing": true,
+      "summary": "Cập nhật giá bán và các chương trình ưu đãi giảm giá xe VinFast VF 5 trong tháng 12/2026, với mức giá sau ưu đãi chỉ còn từ 416 triệu đồng.",
+      "extracted_count": 1
     },
     {
       "video_id": "KVGUX-1suwE",
@@ -1963,6 +1973,78 @@ window.CAR_PRICE_DATA = {
       "video_url": "https://www.youtube.com/watch?v=x2AvHkn28wU&t=630s",
       "timestamp_seconds": 630,
       "timestamp_label": "10:30"
+    },
+    {
+      "car_id": "vinfast-vf-5-tieu-chuan",
+      "brand": "VinFast",
+      "model": "VF 5",
+      "trim": "Tiêu chuẩn",
+      "year": 2026,
+      "segment": "CUV/SUV cỡ A",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "video_id": "Z08WBhDq1Rc",
+          "video_title": "Giá VinFast VF 5 Tháng 11 Hơn 400 Triệu. Nên Chốt Luôn Hay Chờ VF 5 Mới? | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=Z08WBhDq1Rc&t=324s",
+          "timestamp_seconds": 324,
+          "timestamp_label": "05:24",
+          "listed_price": 496.0,
+          "discount_amount": 55.0,
+          "discount_pct": 11.1,
+          "net_price": 441.0,
+          "otr_tinh": 443.0,
+          "otr_hcm": 457.0,
+          "otr_hn": 457.0
+        },
+        {
+          "date": "2026-11-19",
+          "video_id": "wxt5XzrtcF0",
+          "video_title": "Giảm Gần 100 Triệu. VinFast VF 5 Xả Kho Tháng 11, Hơn 400 Triệu Là Có Xe! | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=wxt5XzrtcF0&t=222s",
+          "timestamp_seconds": 222,
+          "timestamp_label": "03:42",
+          "listed_price": 496.0,
+          "discount_amount": 80.0,
+          "discount_pct": 16.1,
+          "net_price": 416.0,
+          "otr_tinh": 418.0,
+          "otr_hcm": 432.0,
+          "otr_hn": 432.0
+        },
+        {
+          "date": "2026-12-12",
+          "year": 2026,
+          "video_id": "lXYwDIXdU8I",
+          "video_title": "Giá VinFast VF 5 Tháng 12/2026. Xả Kho Còn Hơn 400 Triệu. Chốt Ngay Hay Chờ Bản Mới? | Xe Việt",
+          "video_url": "https://www.youtube.com/watch?v=lXYwDIXdU8I&t=350s",
+          "timestamp_seconds": 350,
+          "timestamp_label": "05:50",
+          "listed_price": 496.0,
+          "discount_amount": 80.0,
+          "discount_pct": 16.1,
+          "net_price": 416.0,
+          "otr_tinh": 418.0,
+          "otr_hcm": 432.0,
+          "otr_hn": 432.0
+        }
+      ],
+      "latest_date": "2026-12-12",
+      "listed_price": 496.0,
+      "discount_amount": 80.0,
+      "discount_pct": 16.1,
+      "net_price": 416.0,
+      "otr_tinh": 418.0,
+      "otr_hcm": 432.0,
+      "otr_hn": 432.0,
+      "net_price_change": 0.0,
+      "discount_change": 0.0,
+      "previous_net_price": 416.0,
+      "video_id": "lXYwDIXdU8I",
+      "video_title": "Giá VinFast VF 5 Tháng 12/2026. Xả Kho Còn Hơn 400 Triệu. Chốt Ngay Hay Chờ Bản Mới? | Xe Việt",
+      "video_url": "https://www.youtube.com/watch?v=lXYwDIXdU8I&t=350s",
+      "timestamp_seconds": 350,
+      "timestamp_label": "05:50"
     },
     {
       "car_id": "kia-sonet-premium",
@@ -10344,62 +10426,6 @@ window.CAR_PRICE_DATA = {
       "video_url": "https://www.youtube.com/watch?v=3BLcGypH0Rs&t=216s",
       "timestamp_seconds": 216,
       "timestamp_label": "03:36"
-    },
-    {
-      "car_id": "vinfast-vf-5-tieu-chuan",
-      "brand": "VinFast",
-      "model": "VF 5",
-      "trim": "Tiêu chuẩn",
-      "year": 2026,
-      "segment": "CUV/SUV cỡ A",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "video_id": "Z08WBhDq1Rc",
-          "video_title": "Giá VinFast VF 5 Tháng 11 Hơn 400 Triệu. Nên Chốt Luôn Hay Chờ VF 5 Mới? | Xe Việt",
-          "video_url": "https://www.youtube.com/watch?v=Z08WBhDq1Rc&t=324s",
-          "timestamp_seconds": 324,
-          "timestamp_label": "05:24",
-          "listed_price": 496.0,
-          "discount_amount": 55.0,
-          "discount_pct": 11.1,
-          "net_price": 441.0,
-          "otr_tinh": 443.0,
-          "otr_hcm": 457.0,
-          "otr_hn": 457.0
-        },
-        {
-          "date": "2026-11-19",
-          "video_id": "wxt5XzrtcF0",
-          "video_title": "Giảm Gần 100 Triệu. VinFast VF 5 Xả Kho Tháng 11, Hơn 400 Triệu Là Có Xe! | Xe Việt",
-          "video_url": "https://www.youtube.com/watch?v=wxt5XzrtcF0&t=222s",
-          "timestamp_seconds": 222,
-          "timestamp_label": "03:42",
-          "listed_price": 496.0,
-          "discount_amount": 80.0,
-          "discount_pct": 16.1,
-          "net_price": 416.0,
-          "otr_tinh": 418.0,
-          "otr_hcm": 432.0,
-          "otr_hn": 432.0
-        }
-      ],
-      "latest_date": "2026-11-19",
-      "listed_price": 496.0,
-      "discount_amount": 80.0,
-      "discount_pct": 16.1,
-      "net_price": 416.0,
-      "otr_tinh": 418.0,
-      "otr_hcm": 432.0,
-      "otr_hn": 432.0,
-      "net_price_change": -25.0,
-      "discount_change": 25.0,
-      "previous_net_price": 441.0,
-      "video_id": "wxt5XzrtcF0",
-      "video_title": "Giảm Gần 100 Triệu. VinFast VF 5 Xả Kho Tháng 11, Hơn 400 Triệu Là Có Xe! | Xe Việt",
-      "video_url": "https://www.youtube.com/watch?v=wxt5XzrtcF0&t=222s",
-      "timestamp_seconds": 222,
-      "timestamp_label": "03:42"
     },
     {
       "car_id": "vinfast-mpv-7-tieu-chuan",
